@@ -1,0 +1,45 @@
+{
+  "id": "pf2e-extra-materials",
+  "title": "Aplopean Precious Materials",
+  "description": "Add customized precious materials to your pathfinder game.",
+  "version": "1.3.3",
+   "url": "https://github.com/Aelanea/Aplopean-Precious-Materials/tree/main",
+  "readme": "https://github.com/Aelanea/Aplopean-Precious-Materials/blob/main/README.md",
+  "manifest": "https://github.com/Aelanea/Aplopean-Precious-Materials/releases/download/1.3.3/module.json",
+  "download": "https://github.com/Aelanea/Aplopean-Precious-Materials/releases/download/1.3.3/module.zip",
+  "changelog": "https://github.com/Aelanea/Aplopean-Precious-Materials/blob/main/CHANGELOG.md",
+  "authors": [
+    {
+      "name": "Aelanea"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.467"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.5.0",
+          "verified": "8.5.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}

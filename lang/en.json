@@ -1,0 +1,60 @@
+{
+  "PF2EXM": {
+    "Menu": {
+      "Name": "Aplopean Precious Materials",
+      "Label": "Manage Materials",
+      "Hint": "Define extra precious materials that show up in the material dropdown of item sheets."
+    },
+    "Config": {
+      "Title": "Aplopean Precious Materials",
+      "Hint": "Each material appears at the top of the material dropdown on matching items, separated from the default materials. The item takes the grade's rarity (Common leaves the item's own rarity alone); level, price, hardness and HP are raised to at least the grade's values, never lowered.",
+      "Add": "Add Material",
+      "Remove": "Remove",
+      "Save": "Save Materials",
+      "NewMaterial": "New Material",
+      "Name": "Name",
+      "Description": "Description (tooltip)",
+      "AppliesTo": "Applies to",
+      "Grades": "Grade",
+      "Enabled": "On",
+      "Level": "Level",
+      "Price": "Price (gp)",
+      "PricePerBulk": "+ gp / Bulk",
+      "Rarity": "Rarity",
+      "Hardness": "Hardness",
+      "HP": "HP",
+      "Empty": "No custom materials yet. Click \"Add Material\" to create one.",
+      "Saved": "Custom materials saved.",
+      "Dropped": "{count} material(s) were not saved: each needs a name, at least one enabled grade and at least one item type.",
+      "Subtitle": "Forge your own precious materials and pick them straight from the item sheet.",
+      "GradesTitle": "Grades",
+      "Details": "Details",
+      "NoTypes": "No item types",
+      "GradeCount": "grades"
+    },
+    "Sheet": {
+      "CustomHeader": "Custom Materials",
+      "DefaultHeader": "Default Materials",
+      "Group": "Custom Materials",
+      "Grade": "Material Grade"
+    },
+    "Grade": {
+      "low": "Low-Grade",
+      "standard": "Standard-Grade",
+      "high": "High-Grade"
+    },
+    "Rarity": {
+      "common": "Common",
+      "uncommon": "Uncommon",
+      "rare": "Rare",
+      "unique": "Unique"
+    },
+    "ItemType": {
+      "weapon": "Weapons",
+      "armor": "Armor",
+      "shield": "Shields",
+      "equipment": "Equipment",
+      "consumable": "Consumables (ammo)"
+    }
+  }
+}

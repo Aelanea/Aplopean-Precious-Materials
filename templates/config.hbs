@@ -1,0 +1,84 @@
+<section class="pxm-config">
+  <header class="pxm-banner">
+    <div class="pxm-banner-icon"><i class="fa-solid fa-gem"></i></div>
+    <div class="pxm-banner-text">
+      <h2>{{localize "PF2EXM.Config.Title"}}</h2>
+      <p>{{localize "PF2EXM.Config.Subtitle"}}</p>
+    </div>
+    <button type="button" class="pxm-btn pxm-btn-gold" data-action="add"><i class="fa-solid fa-plus"></i> {{localize "PF2EXM.Config.Add"}}</button>
+  </header>
+
+  <p class="pxm-hint">{{localize "PF2EXM.Config.Hint"}}</p>
+
+  <div class="pxm-list">
+    {{#each materials}}
+    <details class="pxm-card" open>
+      <summary class="pxm-card-head">
+        <i class="fa-solid fa-chevron-right pxm-chevron"></i>
+        <span class="pxm-card-title">{{#if label}}{{label}}{{else}}{{localize "PF2EXM.Config.NewMaterial"}}{{/if}}</span>
+        <span class="pxm-badges">
+          {{#each typeLabels}}<span class="pxm-badge">{{this}}</span>{{/each}}
+          <span class="pxm-badge pxm-badge-gold">{{gradeCount}} {{localize "PF2EXM.Config.GradeCount"}}</span>
+        </span>
+        <button type="button" class="pxm-icon-btn" data-action="remove" data-index="{{index}}" data-tooltip="PF2EXM.Config.Remove"><i class="fa-solid fa-trash"></i></button>
+      </summary>
+
+      <div class="pxm-card-body">
+        <input type="hidden" name="{{prefix}}.id" value="{{id}}">
+
+        <div class="pxm-row">
+          <label class="pxm-field">
+            <span>{{localize "PF2EXM.Config.Name"}}</span>
+            <input type="text" name="{{prefix}}.label" value="{{label}}">
+          </label>
+          <label class="pxm-field pxm-grow">
+            <span>{{localize "PF2EXM.Config.Description"}}</span>
+            <input type="text" name="{{prefix}}.description" value="{{description}}">
+          </label>
+        </div>
+
+        <div class="pxm-section-title">{{localize "PF2EXM.Config.AppliesTo"}}</div>
+        <div class="pxm-pills">
+          {{#each types}}
+          <label class="pxm-pill"><input type="checkbox" name="{{name}}" {{checked checked}}><span>{{label}}</span></label>
+          {{/each}}
+        </div>
+
+        <div class="pxm-section-title">{{localize "PF2EXM.Config.GradesTitle"}}</div>
+        <div class="pxm-grades">
+          {{#each grades}}
+          <div class="pxm-grade pxm-grade-{{key}}">
+            <label class="pxm-grade-head">
+              <input type="checkbox" class="pxm-toggle" name="{{prefix}}.enabled" {{checked enabled}}>
+              <span class="pxm-switch"></span>
+              <span class="pxm-grade-name">{{label}}</span>
+            </label>
+            <div class="pxm-grade-fields">
+              <label class="pxm-mini"><span>{{localize "PF2EXM.Config.Level"}}</span><input type="number" min="0" step="1" name="{{prefix}}.level" value="{{level}}"></label>
+              <label class="pxm-mini"><span>{{localize "PF2EXM.Config.Rarity"}}</span>
+                <select name="{{prefix}}.rarity">
+                  {{#each rarities}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+                </select>
+              </label>
+              <label class="pxm-mini"><span>{{localize "PF2EXM.Config.Price"}}</span><input type="number" min="0" step="any" name="{{prefix}}.price" value="{{price}}"></label>
+              <label class="pxm-mini"><span>{{localize "PF2EXM.Config.PricePerBulk"}}</span><input type="number" min="0" step="any" name="{{prefix}}.pricePerBulk" value="{{pricePerBulk}}"></label>
+              <label class="pxm-mini"><span>{{localize "PF2EXM.Config.Hardness"}}</span><input type="number" min="0" step="1" name="{{prefix}}.hardness" value="{{hardness}}"></label>
+              <label class="pxm-mini"><span>{{localize "PF2EXM.Config.HP"}}</span><input type="number" min="0" step="1" name="{{prefix}}.hp" value="{{hp}}"></label>
+            </div>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+    </details>
+    {{else}}
+    <div class="pxm-empty">
+      <i class="fa-regular fa-gem"></i>
+      <p>{{localize "PF2EXM.Config.Empty"}}</p>
+    </div>
+    {{/each}}
+  </div>
+
+  <footer class="pxm-footer">
+    <button type="submit" class="pxm-btn pxm-btn-gold"><i class="fa-solid fa-floppy-disk"></i> {{localize "PF2EXM.Config.Save"}}</button>
+  </footer>
+</section>
